@@ -19,7 +19,9 @@ if __name__=='__main__':
     from eval_local import sc,ops
     I=L['unseen'];NR=int(I[:,2].max())+1;a=sc('wide',1.,'unseen')[0];b=sc('gbt',1.,'unseen')[0];by=[np.where(I[:,2]==r)[0] for r in range(NR)];g=np.random.default_rng(0);D=[]
     for _ in range(1000):
-        k=np.concatenate([by[i] for i in g.integers(0,NR,NR)]);D.append(ap(I[k,1],a[k])/ap(I[k,1],b[k])-1)
+        k=np.concatenate([by[i] for i in g.integers(0,NR,NR)])
+        if not I[k,1].any(): continue  # only possible in the tiny SMOKE run
+        D.append(ap(I[k,1],a[k])/ap(I[k,1],b[k])-1)
     print('wide AP',ap(I[:,1],a),'gain vs gbt',ap(I[:,1],a)/ap(I[:,1],b)-1,np.percentile(D,[2.5,97.5]))
     for n,q in(('wide',a),('gbt',b)):
         for r in(1.,3.):print(n,'FA/h',r,'caught, lead',ops(I,q,r))

@@ -41,7 +41,9 @@ if __name__=='__main__':
             if w is None:continue
             D=[]
             for _ in range(1000):
-                k=np.concatenate([by[i] for i in g.integers(0,NR,NR)]);D.append(ap(I[k,1],w[k])/ap(I[k,1],b[k])-1)
+                k=np.concatenate([by[i] for i in g.integers(0,NR,NR)])
+                if not I[k,1].any(): continue  # only possible in the tiny SMOKE run
+                D.append(ap(I[k,1],w[k])/ap(I[k,1],b[k])-1)
             print(f'{n} vs {base}: relative gain {ap(I[:,1],w)/ap(I[:,1],b)-1:+.3f} 95% [{np.percentile(D,2.5):+.3f},{np.percentile(D,97.5):+.3f}]',flush=True)
         # lead-time breakdown
         for a,b_ in((10,25),(25,40),(40,60)):

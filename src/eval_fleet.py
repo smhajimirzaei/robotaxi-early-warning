@@ -5,7 +5,7 @@ from eval_local import ops
 I=np.load('I_test.npy');V=np.load('I_val.npy');y=I[:,1]
 def sc(n,s):
     f=sorted(glob.glob(f'S_{n}_1.0_?_{s}.npy'));return sum(rankdata(np.load(a)) for a in f)/len(f)
-NR=int(I[:,2].max())+1;by=[np.where(I[:,2]==r)[0] for r in range(NR)];g=np.random.default_rng(0);BK=[np.concatenate([by[i] for i in g.integers(0,NR,NR)]) for _ in range(500)]
+NR=int(I[:,2].max())+1;by=[np.where(I[:,2]==r)[0] for r in range(NR)];g=np.random.default_rng(0);BK=[np.concatenate([by[i] for i in g.integers(0,NR,NR)]) for _ in range(500)];BK=[k for k in BK if y[k].any()]
 def boot(n):s=sc(n,'test');return np.array([ap(y[k],s[k]) for k in BK])
 ci=lambda d:'[%.3f, %.3f]'%tuple(np.percentile(d,[2.5,97.5]))
 if __name__=='__main__':

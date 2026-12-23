@@ -1,6 +1,7 @@
 #!/usr/bin/env bash
 # Full pipeline. Writes everything to ./work.  Usage: ./reproduce.sh local|fleet|all
 # SMOKE=1 ./reproduce.sh all   runs a tiny version that only checks that the code works.
+# SKIP_SIM=1 reuses simulated own-sensor runs already in ./work/logs.
 set -euo pipefail
 S="$(cd "$(dirname "$0")" && pwd)/src"; W="${WORK:-$S/../work}"; mkdir -p "$W"; cd "$W"
 export OMP_NUM_THREADS="${OMP_NUM_THREADS:-1}" NT="${NT:-4}"
@@ -15,7 +16,7 @@ UNSEEN="[(2000+i,200+i%12,7000+i) for i in range($TE)]"; SEEN="[(3000+i,i%16,900
 NEW="[(4000+i,300+i%12,12000+i) for i in range($TE)]"
 
 # Test 1: each taxi uses only its own sensors. The fleet test reuses its training and validation data.
-python "$S/sim_local.py" "$TRAIN+$VAL+$UNSEEN+$SEEN" 2520
+[ -n "${SKIP_SIM:-}" ] || python "$S/sim_local.py" "$TRAIN+$VAL+$UNSEEN+$SEEN" 2520
 python "$S/prep_local.py"
 if [ "$what" != fleet ]; then
   for s in $SEEDS; do python "$S/wm_local.py" wm $s $I1; python "$S/wm_local.py" clf $s $I2; done
