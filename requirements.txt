@@ -1,0 +1,8 @@
+numpy==2.5.5
+scipy==1.18.1
+scikit-learn==1.10.0
+lightgbm==4.7.0
+torch==2.16.0
+eclipse-sumo==1.29.0.1
+libsumo==1.29.0.1
+sumolib==1.29.0

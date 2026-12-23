@@ -1,0 +1,20 @@
+wm 1 0 rec 93.48 kl 1.0 1 s
+wm 1 500 rec 36.319 kl 5.219 231 s
+wm 1 1000 rec 22.026 kl 10.374 468 s
+wm 1 1500 rec 11.133 kl 10.11 694 s
+wm 1 2000 rec 10.483 kl 10.942 909 s
+wm 1 2500 rec 11.094 kl 11.516 1131 s
+wm 1 3000 rec 9.756 kl 11.783 1359 s
+wm 1 3500 rec 7.987 kl 12.748 1596 s
+wm 1 4000 rec 9.69 kl 13.029 1841 s
+wm 1 4500 rec 7.995 kl 13.865 2076 s
+wm 1 5000 rec 7.76 kl 13.525 2318 s
+wm 1 5500 rec 7.037 kl 13.754 2554 s
+wm 1 6000 rec 5.308 kl 13.187 2781 s
+wm 1 6500 rec 6.477 kl 13.789 3035 s
+wm 1 6999 rec 5.93 kl 13.841 3341 s
+feat 1 val 64322 805
+feat 1 unseen 199886 3016
+feat 1 seen 65400 3680
+feat 1 train 201538 5670
+feat done 1

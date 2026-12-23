@@ -1,0 +1,6 @@
+0 0 open-loop progress nll 2.7979 rec 171.174 kl 0.5 1 s
+0 500 open-loop progress nll 1.5083 rec 63.365 kl 6.061 322 s
+0 1000 open-loop progress nll 1.397 rec 51.962 kl 32.322 526 s
+0 1500 open-loop progress nll 1.3544 rec 54.139 kl 180.802 725 s
+0 2000 open-loop progress nll 1.2944 rec 46.836 kl 488.39 929 s
+0 2500 open-loop progress nll 1.3269 rec 55.997 kl 1542.667 1118 s

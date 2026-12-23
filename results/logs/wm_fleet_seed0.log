@@ -1,0 +1,15 @@
+0 0 open-loop progress nll 2.7955 rec 171.826 kl 0.18 val nll 2.7882 1 s
+0 500 open-loop progress nll 1.4748 rec 64.363 kl 9.22 val nll 1.5444 115 s
+0 1000 open-loop progress nll 1.3057 rec 53.448 kl 13.616 val nll 1.3895 226 s
+0 1500 open-loop progress nll 1.2388 rec 51.54 kl 18.638 val nll 1.3433 340 s
+0 2000 open-loop progress nll 1.1604 rec 43.634 kl 21.383 val nll 1.3133 446 s
+0 2500 open-loop progress nll 1.1977 rec 49.401 kl 22.704 val nll 1.2984 554 s
+0 3000 open-loop progress nll 1.2259 rec 39.567 kl 24.675 val nll 1.2645 653 s
+0 3500 open-loop progress nll 1.1769 rec 50.292 kl 26.386 val nll 1.2428 749 s
+0 4000 open-loop progress nll 1.206 rec 44.338 kl 27.602 val nll 1.2412 856 s
+0 4500 open-loop progress nll 1.1456 rec 44.991 kl 26.864 val nll 1.2275 947 s
+0 5000 open-loop progress nll 1.1885 rec 39.943 kl 27.652 val nll 1.2218 1043 s
+0 5500 open-loop progress nll 1.0465 rec 48.119 kl 28.448 val nll 1.2187 1146 s
+0 5999 open-loop progress nll 1.1099 rec 44.884 kl 27.681 val nll 1.2161 1250 s
+CALIB val predicted still 0.0927 real 0.0838
+CALIB test predicted still 0.0938 real 0.0813

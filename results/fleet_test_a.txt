@@ -1,0 +1,4 @@
+Alocal val 0.0758 test AP 0.0603 AUC 0.697 | 1 FA/h caught 0.088 lead 24 | 3 FA/h caught 0.201 lead 34
+Afleet val 0.3085 test AP 0.2560 AUC 0.875 | 1 FA/h caught 0.299 lead 41 | 3 FA/h caught 0.446 lead 47
+Aperfect val 0.3508 test AP 0.2883 AUC 0.895 | 1 FA/h caught 0.326 lead 38 | 3 FA/h caught 0.503 lead 46
+fleet/local 3.2421500163058106 [2.298, 4.541] share of perfect gain kept 0.8583036693680036 [0.801, 0.936]
