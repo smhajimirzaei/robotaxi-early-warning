@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robotaxi-warning"
+version = "1.0.0"
+description = "Can a world model warn early that a robotaxi is about to get stuck? Two tests in SUMO."
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{ name = "Morteza Mirzaei" }]
+requires-python = ">=3.11"
+dependencies = [
+  "eclipse-sumo>=1.29",
+  "libsumo>=1.29",
+  "lightgbm>=4.7",
+  "numpy>=2.3",
+  "scikit-learn>=1.8",
+  "scipy>=1.16",
+  "sumolib>=1.29",
+  "torch>=2.8",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "ruff"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.ruff.lint]
+select = ["B", "E", "F", "I", "NPY", "SIM", "UP"]
+ignore = ["B905", "SIM105"]

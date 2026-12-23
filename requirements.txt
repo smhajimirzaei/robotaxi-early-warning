@@ -1,8 +1,9 @@
-numpy==2.5.5
-scipy==1.18.1
-scikit-learn==1.10.0
-lightgbm==4.7.0
-torch==2.16.0
+# Exact versions used for the published results (Python 3.13)
 eclipse-sumo==1.29.0.1
 libsumo==1.29.0.1
+lightgbm==4.7.0
+numpy==2.5.5
+scikit-learn==1.10.0
+scipy==1.18.1
 sumolib==1.29.0
+torch==2.16.0

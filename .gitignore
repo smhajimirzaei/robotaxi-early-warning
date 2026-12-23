@@ -3,3 +3,7 @@ __pycache__/
 *.npy
 *.npz
 *.pt
+*.egg-info/
+.venv/
+.pytest_cache/
+.ruff_cache/

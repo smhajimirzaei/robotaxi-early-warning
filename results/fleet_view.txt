@@ -1,0 +1,35 @@
+== Test A: does the gain survive with fleet sightings only? ==
+Random guessing: 0.0232 average precision (AP).
+method                                  val AP  test AP  AUROC   caught and median lead at
+                                                                 1 false alarm/h   3 false alarms/h
+fleet/trees_own_only                    0.0758   0.0603  0.697    8.8%   24 s     20.1%   34 s
+fleet/trees                             0.3085   0.2560  0.875   29.9%   41 s     44.6%   47 s
+fleet/trees_perfect_view                0.3508   0.2883  0.895   32.6%   38 s     50.3%   46 s
+fleet/trees vs fleet/trees_own_only: +324.2% (95% interval +229.8% to +454.1%)
+share of the perfect view's gain kept: 85.8% (95% interval 80.1% to 93.6%) -> PASS
+
+== Test B: does a world model beat the best baseline? ==
+Random guessing: 0.0232 average precision (AP).
+method                                  val AP  test AP  AUROC   caught and median lead at
+                                                                 1 false alarm/h   3 false alarms/h
+fleet/trees                             0.3085   0.2560  0.875   29.9%   41 s     44.6%   47 s
+fleet/logreg                            0.2399   0.2028  0.853   22.0%   37 s     39.3%   44 s
+fleet/gru                               0.3021   0.2407  0.877   28.2%   36 s     44.4%   44 s
+fleet/world_model                       0.2857   0.2403  0.871   27.2%   38 s     44.8%   44 s
+fleet/trees_plus_world_model            0.3107   0.2528  0.879   28.6%   38 s     44.6%   45 s
+fleet/trees_plus_imagined               0.3069   0.2563  0.879   29.7%   36 s     44.1%   45 s
+fleet/trees_plus_world_model vs fleet/trees: -1.2% (95% interval -4.9% to +3.4%) -> FAIL
+fleet/world_model vs fleet/trees: -6.1% (95% interval -10.1% to -2.1%)
+fleet/trees_plus_imagined vs fleet/trees: +0.1% (95% interval -2.9% to +3.6%)
+
+== Follow-up: labels from 5% of runs, and no labels ==
+Random guessing: 0.0232 average precision (AP).
+method                                  val AP  test AP  AUROC   caught and median lead at
+                                                                 1 false alarm/h   3 false alarms/h
+fleet_few_labels/trees                  0.2453   0.2031  0.833   23.8%   34 s     40.8%   42 s
+fleet_few_labels/world_model            0.2366   0.2056  0.844   23.4%   36 s     39.8%   44 s
+fleet_few_labels/trees_plus_imagined    0.2267   0.2038  0.848   22.8%   36 s     39.3%   44 s
+fleet_no_labels/world_model             0.1430   0.1106  0.757   17.0%   20 s     35.9%   25 s
+fleet_no_labels/longest_standstill      0.1975   0.1585  0.786   16.8%   51 s     39.4%   50 s
+fleet_few_labels/world_model vs fleet_few_labels/trees: +1.3% (95% interval -7.7% to +11.0%)
+fleet_few_labels/trees_plus_imagined vs fleet_few_labels/trees: +0.4% (95% interval -7.6% to +9.6%)

@@ -1,7 +1,0 @@
-L5tree val 0.2453 test AP 0.2031 AUC 0.833 | 1 FA/h caught 0.238 lead 34 | 3 FA/h caught 0.408 lead 42
-L5wm val 0.2366 test AP 0.2056 AUC 0.844 | 1 FA/h caught 0.234 lead 36 | 3 FA/h caught 0.398 lead 44
-L5imag val 0.2267 test AP 0.2038 AUC 0.848 | 1 FA/h caught 0.228 lead 36 | 3 FA/h caught 0.393 lead 44
-Lfree val 0.1430 test AP 0.1106 AUC 0.757 | 1 FA/h caught 0.170 lead 20 | 3 FA/h caught 0.359 lead 25
-L5wm vs L5tree 0.013 [-0.077, 0.110]
-L5imag vs L5tree 0.004 [-0.076, 0.096]
-Lfree vs L5tree -0.456 [-0.541, -0.374]
