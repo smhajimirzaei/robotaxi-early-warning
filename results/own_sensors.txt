@@ -17,7 +17,7 @@ labels 0.05
 method       val  | unseen AP (per seed) AUC | seen AP | caught@1FA/h lead(s) | rank
 logreg       0.0538 | 0.0416 [0.0416] 0.598 | 0.0410 | 0.034 38
 gbt          0.0532 | 0.0410 [0.0389, 0.0386, 0.0382] 0.595 | 0.0373 | 0.036 28
-gru          0.0510 | 0.0393 [0.0387, 0.0387] 0.576 | 0.0356 | 0.043 37
+gru          0.0506 | 0.0378 [0.0387, 0.0387, 0.0362] 0.573 | 0.0359 | 0.040 31
 labelfree    0.0301 | 0.0228 [0.0233, 0.0226, 0.0235] 0.461 | 0.0264 | 0.009 42
 latent       0.0635 | 0.0436 [0.0433, 0.0407, 0.0447] 0.602 | 0.0442 | 0.047 30
 wm           0.0622 | 0.0437 [0.0432, 0.0415, 0.0439] 0.602 | 0.0458 | 0.041 31
@@ -25,6 +25,6 @@ rawplusimag  0.0545 | 0.0391 [0.0381, 0.0376, 0.0394] 0.595 | 0.0376 | 0.035 25
 wm vs logreg: relative gain +0.050 95% [-0.071,+0.162]
 rawplusimag vs logreg: relative gain -0.060 95% [-0.204,+0.081]
 latent vs logreg: relative gain +0.048 95% [-0.085,+0.164]
-event 10-25s ahead, base 0.0074 {'logreg': 0.0149, 'gbt': 0.0148, 'gru': 0.0138, 'labelfree': 0.0065, 'latent': 0.017, 'wm': 0.0182, 'rawplusimag': 0.0157}
-event 25-40s ahead, base 0.0070 {'logreg': 0.012, 'gbt': 0.013, 'gru': 0.0112, 'labelfree': 0.006, 'latent': 0.0124, 'wm': 0.0123, 'rawplusimag': 0.0116}
-event 40-60s ahead, base 0.0107 {'logreg': 0.0168, 'gbt': 0.0157, 'gru': 0.0161, 'labelfree': 0.0109, 'latent': 0.0171, 'wm': 0.0168, 'rawplusimag': 0.0148}
+event 10-25s ahead, base 0.0074 {'logreg': 0.0149, 'gbt': 0.0148, 'gru': 0.0134, 'labelfree': 0.0065, 'latent': 0.017, 'wm': 0.0182, 'rawplusimag': 0.0157}
+event 25-40s ahead, base 0.0070 {'logreg': 0.012, 'gbt': 0.013, 'gru': 0.0105, 'labelfree': 0.006, 'latent': 0.0124, 'wm': 0.0123, 'rawplusimag': 0.0116}
+event 40-60s ahead, base 0.0107 {'logreg': 0.0168, 'gbt': 0.0157, 'gru': 0.0156, 'labelfree': 0.0109, 'latent': 0.0171, 'wm': 0.0168, 'rawplusimag': 0.0148}
